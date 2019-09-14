@@ -136,3 +136,9 @@ You should now be able to control the test light using the scene item!
 
 You should now read the rest of the documentation to familiarize yourself with
 all of the concepts in Eos.
+
+
+[getstart1]: ../raw/master/images/getstart1.png "Navigation Menu"
+[editor-light]: ../raw/master/images/editor-light.png "Editor Light Menu"
+[getstart3]: ../raw/master/images/getstart3.png "Navigation Menu"
+[getstart4]: ../raw/master/images/getstart4.png "Sitemap"

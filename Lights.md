@@ -1,7 +1,7 @@
 Eos sends commands to *Lights* based on a *Scene*. In order for Eos to control
 an item it needs to be of a certain item type (see light types below) and have
 a metadata namespace called `eos` with a value of `True`. The easiest way
-to enable items to be Eos Lights is using the [Editor].
+to enable items to be Eos Lights is using the [Editor](Editor).
 
 ## Types
 

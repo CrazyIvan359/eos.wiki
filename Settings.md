@@ -1,5 +1,5 @@
 Eos uses settings stored in metadata to determined what state a light
-should be in for a given scene. The [Editor] is the recommended way
+should be in for a given scene. The [Editor](Editor) is the recommended way
 to modify settings. Read on for more information about settings and how Eos
 discovers them.
 
@@ -104,6 +104,9 @@ the scene in each of the locations shown above and use the first occurance
 it finds. Settings for a scene do not need to be defined at the same depth,
 Eos will always use the setting at the shallowest depth, regardless of
 where other scene settings were found.
+
+Group settings will be inherited from parent groups recursively. Settings
+in child groups will override settings from the parent group.
 
 
 ## Options

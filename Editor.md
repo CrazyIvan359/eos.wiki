@@ -143,3 +143,11 @@ a specific light type in a group.
 *   *Apply* will update the light type but will not save it to openHAB, you
     must *Save* the group you are editing to save your changes to openHAB.
 *   *Cancel* will discard all changes made to the light type.
+
+
+[Options]: Settings#options
+[editor-nav]: ../raw/master/images/editor-nav.png "Editor Navigation Menu"
+[editor-light]: ../raw/master/images/editor-light.png "Editor Light Menu"
+[editor-scene]: ../raw/master/images/editor-scene.png "Editor Scene Menu"
+[editor-group]: ../raw/master/images/editor-group.png "Editor Group Menu"
+[editor-type]: ../raw/master/images/editor-type.png "Editor Light Type Menu"
