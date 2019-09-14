@@ -1,0 +1,11 @@
+[Home](Home)  
+[Installation](Installation)  
+[Releases](../releases)  
+[Change Log](../blob/CHANGELOG.md)  
+
+[Getting Started](Getting-Started)  
+[Scenes](Scenes)  
+[Lights](Lights)  
+[Settings](Settings)  
+[Configuration](Configuration)  
+[Editor](Editor)  
