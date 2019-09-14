@@ -4,24 +4,24 @@ settings.
 ## Launching
 
 In order to run the *Eos Editor* you will need to install Python 3.x and
-some dependencies. If you followed the :doc:`Getting Started` instructions
-you should already have these installed. If you do not, the following
-command will install the dependencies for the *Eos Editor*:
+some dependencies. If you followed the [Getting Started](Getting-Started)
+instructions you should already have these installed. If you do not, the
+following command will install the dependencies for the *Eos Editor*:
 
 ```none
-pip3 install prompt_toolkit==2.0.7 click pygments requests
+pip3 install -r editor/requirements.txt
 ```
 
 Use the following command to launch the *Eos Editor*:
 
 ```none
-python3 {OH_CONF}/automation/lib/python/community/eos/editor
+python3 eos-editor
 ```
 
 For detailed information on commands and options for the editor, run:
 
 ```none
-python3 {OH_CONF}/automation/lib/python/community/eos/editor --help
+python3 eos-editor --help
 ```
 
 
