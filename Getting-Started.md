@@ -78,7 +78,7 @@ that come with Eos to help you get started.
 
 ## 3. Install Eos - Part 1
 
-Copy or link the `Community/Eos Lighting/automation/lib/python/community/eos`
+Copy or link the `eos/automation/lib/python/community/eos`
 directory into `{OH_CONF}/automation/lib/python/community`.
 
 ## 4. Enable Test Light
@@ -117,7 +117,7 @@ The item will now appear in the *Eos Lights* category.
 
 ## 5. Install Eos - Part 2
 
-Copy or link the `Community/Eos Lighting/automation/jsr223/python/community/eos`
+Copy or link the `eos/automation/jsr223/python/community/eos`
 directory into `{OH_CONF}/automation/jsr223/python/community`.  
 Eos will be loaded immediately and you should see the following log entries:
 

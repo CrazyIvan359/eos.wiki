@@ -3,9 +3,8 @@ control and custom scenes.
 
 <br>
 
-Get started on the [Installation](Installation)
-page or get the latest version from the
-[Releases](https://github.com/CrazyIvan359/mqttany/releases) page.
+Check out the [Getting Started](Getting-Started) page or get the latest version
+from the [Releases](../releases) page.
 
 <br>
 <br>

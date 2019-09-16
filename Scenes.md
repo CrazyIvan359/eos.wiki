@@ -35,7 +35,7 @@ home from a single scene item, for example.
 
 ## Types
 
-There are 3 types of scene in Eos, determined based on what settings are
+There are 4 types of scene in Eos, determined based on what settings are
 found first. Each one uses different settings and determines the light
 state in different ways.
 
@@ -91,18 +91,31 @@ Only *Dimmer* and *Color* type lights can be used with *Scaled* scenes.
 | :--- |
 | Eos creates a rule when it initializes that triggers on changes to `level_source` item states. If you change the `level_source` setting without reinitializing Eos the scene will still be evalutated correctly, but Eos will not know when the item's state changes and will not update the light automatically.
 
+### *Alias*
+
+*Alias* type scenes are a special type of scene that allow you to reference
+another scene to use settings from. If Eos finds an `alias_scene` setting it
+will immediately switch to using settings from that scene. Normal scene
+evaluation then occurs, as if the alias scene had been set for the light.
+Aliases cannot be chained, only the first alias setting will be followed.
+
+An *Alias* type scene is selected before any other scene type if Eos finds an
+`alias_scene` setting in a scene definition (depths 1-5).
+
 ## Inferring Type
 
 The scene type is inferred based on the settings Eos finds. Settings used
 to infer scene types are listed above for each scene type.
 
-1.  Eos will first look for a *Fixed* type scene at depths 1-5
+1.  Eos will first look for an *Alias* type scene at depths 1-5. If it finds
+    one it will switch to that scene name and continue at step 2.
+2.  It will then look for a *Fixed* type scene at depths 1-5
     (see [Search Pattern](Settings#search-pattern) for
     a description of depths), if it finds a telltale setting it will assume
     the scene is a *Fixed* type.
-2.  If it did not find a *Fixed* type scene, and the light is a *Dimmer*
+3.  If it did not find a *Fixed* type scene, and the light is a *Dimmer*
     or *Color* type, it will look for a *Scaled* type scene.
-3.  If it did not find a *Scaled* type scene or if the light is a *Switch*
+4.  If it did not find a *Scaled* type scene or if the light is a *Switch*
     type, it will look for a *Threshold* type scene.
-4.  If a scene type has not yet been determined, Eos will repeat the above
-    search at depths 6-10.
+5.  If a scene type has not yet been determined, Eos will repeat steps 2-4 at
+    depths 6-10.

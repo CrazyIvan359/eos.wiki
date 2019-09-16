@@ -1,5 +1,4 @@
 [Home](Home)  
-[Installation](Installation)  
 [Releases](../releases)  
 [Change Log](../blob/CHANGELOG.md)  
 

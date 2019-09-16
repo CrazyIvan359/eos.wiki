@@ -7,6 +7,11 @@ discovers them.
 | :--- |
 | It is not recommended to set Eos metadata in items files as this will prevent the *Eos Editor* from being able to modify them.
 
+## *Alias* Scenes
+
+*   `alias_scene` should be the name of another scene to evaluate. This setting
+    is only valid in scene definitions (depths 1-5).
+
 ## *Fixed* Scenes
 
 *   `state` will be used as a fixed value to evaluate the scene.
