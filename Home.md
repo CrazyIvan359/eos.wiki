@@ -10,6 +10,7 @@ from the [Releases](../releases) page.
 <br>
 <br>
 
+<sub>
 Copyright (c) 2019 Eos Lighting contributors
 
 The Eos Editor includes software from questionary (https://github.com/tmbo/questionary),
@@ -32,3 +33,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+</sub>
