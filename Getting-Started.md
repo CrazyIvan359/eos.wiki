@@ -91,7 +91,7 @@ In order to run the Eos Editor you will need to have Python 3.x installed and a
 few dependencies. Install the dependencies with the following command:
 
 ```none
-pip3 install prompt_toolkit==2.0.7 click pygments requests
+pip3 install -r editor/requirements.txt
 ```
 
 To launch the Eos Editor run:
