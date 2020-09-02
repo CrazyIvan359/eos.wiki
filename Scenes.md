@@ -5,7 +5,7 @@ another part of your home automation to send the scene commands.
 
 When a group's scene item receives a command, a scene update will be
 processed for the group, and any enabled groups will have their scene item set
-to the `"parent"` scene unless they have [follow_parent][Settings#options]
+to the `"parent"` scene unless they have [`follow_parent`](Settings#options)
 disabled.
 
 If a group's scene item's state changes, a scene update will be processed
